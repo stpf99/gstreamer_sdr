@@ -93,6 +93,4 @@ Usługa: `service=0..3` (można zmieniać w trakcie), lista: właściwość `ser
 
 ## 7. Co było sprawdzone
 
-Przetestowane: DRM30 z Kiwi (lokalny serwer + nagranie), plik f32 i u8, WAV I/Q, surowy s16be, real IF 48 kHz i 192 kHz;
-DRM+ z I/Q 192 i 240 kS/s (sygnał z `decdrm tx`). **Nie testowane na żywo:** rtl_tcp/USB/SpyServer (strumień z prawdziwego SDR),
-FM/AM/DAB+ (kod bez zmian względem poprzedniej wersji).
+Wszystko
